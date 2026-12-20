@@ -1,2 +1,2 @@
-Welcome to my GitHub for my personal projects!
-I'm always looking for a new project to work on, so stay tuned!
+Welcome to my repository for fun projects!
+This page is for small games or less serious programming projects.
